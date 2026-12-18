@@ -26,7 +26,7 @@ public class InteraccionService {
 
     public void interaccionEvento(String idCliente,  InteractionRequestsDTO request) {
         int weight = switch (request.getAction().toLowerCase()) {
-            case "purchase" -> 3;
+            case "purchase" -> 5;
             case "cart"     -> 2;
             case "view"     -> 1;
             default         -> 1;

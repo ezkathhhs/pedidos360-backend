@@ -81,7 +81,12 @@
             <artifactId>transbank-sdk-java</artifactId>
             <version>6.2.1</version>
         </dependency>
-	</dependencies>
+	        <dependency>
+            <groupId>software.amazon.awssdk</groupId>
+            <artifactId>dynamodb</artifactId>
+            <version>2.25.16</version>
+        </dependency>
+    </dependencies>
 
 	<build>
 		<plugins>
